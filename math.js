@@ -7,5 +7,5 @@ function subtract(a,b){
 }
  module.exports={
     add,
-    Subtract
- }
+    subtract
+ };
